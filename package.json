@@ -1,6 +1,6 @@
 {
   "name": "purescript-codemirror",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "license": "MIT",
   "repository": "github:rowtype-yoga/purescript-codemirror6",
   "private": true,
@@ -8,6 +8,7 @@
   "dependencies": {
     "@codemirror/commands": "^6.0.0",
     "@codemirror/language": "^6.0.0",
+    "@codemirror/language-data": "^6.5.2",
     "@codemirror/lint": "^6.9.6",
     "@codemirror/state": "^6.0.0",
     "@codemirror/theme-one-dark": "^6.0.0",

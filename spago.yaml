@@ -8,7 +8,7 @@ package:
     - strings: ">=6.0.1 <7.0.0"
     - web-dom: ">=6.0.0 <7.0.0"
   publish:
-    version: 0.0.1
+    version: 0.0.2
     license: MIT
     include:
       - package.json
